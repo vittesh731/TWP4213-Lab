@@ -131,3 +131,226 @@ tfoot td {
   color: var(--color-muted);
   background: #f8fafc;
 }
+
+/* ---------- Contact form ---------- */
+.contact-section,
+.contact-details {
+  max-width: 700px;
+  margin: 1.5rem auto;
+}
+
+.contact-form fieldset {
+  background: var(--color-surface);
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.contact-form legend {
+  font-weight: 700;
+  padding: 0 0.5rem;
+  color: var(--color-primary);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin: 0.75rem 0;
+}
+
+.form-group label {
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 0.7rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: 2px solid var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.8rem 1.6rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--color-accent);
+  color: var(--color-primary);
+}
+
+.btn-secondary {
+  background: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.contact-details address {
+  font-style: normal;
+}
+
+/* ---------- Catalogue page ---------- */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.page-intro {
+  text-align: center;
+  padding: 1.5rem 0 1rem;
+}
+
+.page-intro h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+
+.page-intro p {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.product-card {
+  position: relative;
+  background: var(--color-surface);
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 15px rgb(0 0 0 / 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card h2 {
+  margin: 0.5rem 0;
+  font-size: 1.15rem;
+}
+
+.product-image {
+  margin: 0 0 0.75rem;
+  background: #eef2f7;
+  border-radius: 8px;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+}
+
+.description {
+  margin: 0 0 0.75rem;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+.price {
+  margin: auto 0 1rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.sale-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1;
+
+  padding: 0.35rem 0.7rem;
+
+  background: var(--color-accent);
+  color: var(--color-primary);
+
+  border-radius: 5px;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.cart-button {
+  background: var(--color-primary);
+  color: var(--color-surface);
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.cart-button:hover {
+  background: var(--color-secondary);
+}
+
+/* Featured card spans the full row */
+.featured-product {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  gap: 1.5rem;
+  align-items: center;
+  background: linear-gradient(135deg, #fff7e6, var(--color-surface));
+  border-color: var(--color-accent);
+}
+
+.featured-product .product-image {
+  flex: 0 0 40%;
+  height: 220px;
+  margin: 0;
+  font-size: 6rem;
+}
+
+.featured-details {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.featured-label {
+  color: var(--color-accent);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+.featured-details h2 {
+  font-size: 1.6rem;
+}
+
+.featured-details .price {
+  margin: 0.5rem 0 1rem;
+}
+
+@media (max-width: 600px) {
+  .featured-product {
+    flex-direction: column;
+  }
+
+  .featured-product .product-image {
+    flex: none;
+    width: 100%;
+  }
+}

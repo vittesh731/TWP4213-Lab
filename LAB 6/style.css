@@ -1,0 +1,312 @@
+:root {
+  --color-muted: #64748b;
+  --color-surface: #ffffff;
+  --color-primary: #14213d;
+  --color-secondary: #355c9b;
+  --color-accent: #fca311;
+  --color-danger: #dc2626;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: var(--color-primary);
+  background: #f8fafc;
+}
+
+/* ---------- Promo banner + header ---------- */
+.promo-banner {
+  margin: 0;
+  padding: 0.6rem 1rem;
+  background: var(--color-accent);
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+header.top {
+  background: var(--color-primary);
+  color: var(--color-surface);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 5%;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  h1 {
+    margin: 0;
+    font-size: 1.3rem;
+  }
+
+  small {
+    font-size: 0.6rem;
+    letter-spacing: 2px;
+    color: var(--color-accent);
+  }
+
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  a {
+    color: var(--color-surface);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--color-accent);
+    }
+  }
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  color: var(--color-surface);
+  text-align: center;
+  padding: 4rem 5%;
+}
+
+.hero h2 {
+  margin: 0 0 1rem;
+  font-size: 2.5rem;
+  line-height: 1.1;
+}
+
+.hero h2 span {
+  color: var(--color-accent);
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.btn {
+  padding: 0.8rem 1.6rem;
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--color-accent);
+  color: var(--color-primary);
+}
+
+.btn-outline {
+  border: 2px solid var(--color-surface);
+  color: var(--color-surface);
+}
+
+/* ---------- Support button (fixed) ---------- */
+.support-button {
+  background: var(--color-accent);
+  color: var(--color-primary);
+  padding: 0.9rem 1.4rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 5px 20px #0004;
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 200;
+}
+
+/* ================= TASK A: FEATURED SNEAKERS ================= */
+.featured {
+  background: #e8edf5;
+  padding: 3rem 5%;
+  text-align: center;
+}
+
+.featured h2 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.section-desc {
+  color: var(--color-muted);
+  margin: 0.5rem 0 2rem;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  position: relative;
+  flex: 1 1 260px;
+  max-width: 320px;
+  background: var(--color-surface);
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: left;
+  box-shadow: 0 4px 15px rgb(0 0 0 / 0.08);
+}
+
+.card-img {
+  background: #eef2f7;
+  border-radius: 8px;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  overflow: hidden;
+}
+
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.card .desc {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.card .price {
+  margin: 0 0 1rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.badge {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  z-index: 1;
+}
+
+.badge-sale {
+  background: var(--color-danger);
+  color: var(--color-surface);
+}
+
+.badge-new {
+  background: var(--color-accent);
+  color: var(--color-primary);
+}
+
+.btn-dark {
+  display: block;
+  background: var(--color-primary);
+  color: var(--color-surface);
+  text-align: center;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 0.75rem;
+  border-radius: 6px;
+}
+
+.btn-dark:hover {
+  background: var(--color-secondary);
+}
+
+/* ================= TASK B: GOT QUESTIONS? ================= */
+.faq {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 3rem 5%;
+}
+
+.faq h2 {
+  margin: 0 0 1.5rem;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+.faq details {
+  background: var(--color-surface);
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+  padding: 1rem 1.25rem;
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: 600;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+}
+
+.faq summary::after {
+  content: "+";
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.faq details[open] summary::after {
+  content: "−";
+}
+
+.faq details p {
+  margin: 0.75rem 0 0;
+  color: var(--color-muted);
+}
+
+/* ================= TASK C: FOOTER ================= */
+.site-footer {
+  background: var(--color-primary);
+  color: var(--color-surface);
+  text-align: center;
+  padding: 2.5rem 5%;
+}
+
+.site-footer h3 {
+  margin: 0 0 0.25rem;
+  letter-spacing: 2px;
+}
+
+.site-footer p {
+  margin: 0.4rem 0;
+  font-size: 0.9rem;
+}
+
+.site-footer .tagline {
+  color: var(--color-accent);
+}
+
+.site-footer a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+.site-footer .copyright {
+  margin-top: 1.5rem;
+  color: var(--color-muted);
+  font-size: 0.8rem;
+}
