@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Page</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="top">
+        <h1>Velocity Kicks Store</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="catalog.html">Catalog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="sizing.html">Size Guide</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h3>Review Your Cart Items</h3>
+            <table>
+                <caption>Shopping Cart Summary</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Product Item</th>
+                        <th scope="col">Size</th>
+                        <th scope="col">Qty</th>
+                        <th scope="col">Unit Price</th>
+                        <th scope="col">Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Air Jordan 1 Retro High (1985)</td>
+                        <td>US 9.5</td>
+                        <td>1</td>
+                        <td>RM 850.00</td>
+                        <td>RM 850.00</td>
+                    </tr>
+                    <tr>
+                        <td>Cedar Wood Shoe Trees</td>
+                        <td>Standard</td>
+                        <td>1</td>
+                        <td>RM 45.00</td>
+                        <td>RM 45.00</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row" colspan="4">Items Subtotal :</th>
+                        <td>RM 895.00</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" colspan="4">Tracked Express Courier :</th>
+                        <td>RM 15.00</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" colspan="4">Total Payable :</th>
+                        <td><strong>RM 910.00</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section>
+            <form action="checkout.php" method="POST">
+                <fieldset>
+                    <legend>Delivery Address</legend>
+                    <p>
+                        <label for="ship-name">Recipient Full Name:</label>
+                        <input type="text" id="ship-name" name="shipping_name" required placeholder="Suhaimi Sarip">
+                    </p>
+                    <p>
+                        <label for="addr1">Address Line 1:</label><br>
+                        <input type="text" id="addr1" name="address1" required placeholder="No. 25, Jalan Melaka Raya 1">
+                    </p>
+                    <p>
+                        <label for="addr2">Address Line 2:</label><br>
+                        <input type="text" id="addr2" name="address2" placeholder="Taman Melaka Raya">
+                    </p>
+                    <p>
+                        <label for="postcode">Postcode:</label><br>
+                        <input type="text" id="postcode" name="postcode" pattern="[0-9]{5}" placeholder="75450" minlength="3" required>
+                    </p>
+                    <p>
+                        <label for="city">City:</label><br>
+                        <input type="text" id="city" name="city" required placeholder="Melaka">
+                    </p>
+                    <p>
+                        <select id="state" name="state" required>
+                            <option value="">-- Please Select State --</option>
+                            <option value="johor">Johor</option>
+                            <option value="kedah">Kedah</option>
+                            <option value="kelantan">Kelantan</option>
+                            <option value="melaka">Melaka</option>
+                            <option value="negeri-sembilan">Negeri Sembilan</option>
+                            <option value="pahang">Pahang</option>
+                            <option value="penang">Penang</option>
+                            <option value="perak">Perak</option>
+                            <option value="perlis">Perlis</option>
+                            <option value="sabah">Sabah</option>
+                            <option value="sarawak">Sarawak</option>
+                            <option value="selangor">Selangor</option>
+                            <option value="terengganu">Terengganu</option>
+                            <option value="kl">Kuala Lumpur</option>
+                        </select>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Verification &amp; Payment Gateway</legend>
+                    <p>Select Payment Method :</p>
+                    <p>
+                        <input type="radio" id="pay-fpx" name="payment_gateway" value="fpx" checked>
+                        <label for="pay-fpx">Online Banking (FPX)</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="pay-card" name="payment_gateway" value="card">
+                        <label for="pay-card">Credit / Debit Card</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="pay-ewallet" name="payment_gateway" value="ewallet">
+                        <label for="pay-ewallet">E-Wallet (Touch 'n Go / GrabPay)</label>
+                    </p>
+                </fieldset>
+
+                <p><button type="submit">Place Order</button></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Velocity Kicks. All rights reserved.</p>
+    </footer>
+</body>
+</html>

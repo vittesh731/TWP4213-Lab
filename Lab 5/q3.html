@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Registration</title>
+</head>
+<body>
+    <h2>Register a New Account</h2>
+    <form action="register.php" method="post">
+        <fieldset>
+            <legend>Personal Details</legend>
+            <p>
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" maxlength="55" size="60" required>
+            </p>
+            <p>
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="password" maxlength="12" size="15" required>
+            </p>
+            <p>
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+            </p>
+            <p>
+                <label for="birthday">Your Birthday:</label><br>
+                <input type="date" id="birthday" name="birthday" max="2008-12-15" required><br>
+                <small>Must be at least 18 years old</small>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Account Type</legend>
+            <p>
+                <input type="radio" id="type-customer" name="account_type" value="customer">
+                <label for="type-customer">Customer</label><br>
+                <input type="radio" id="type-seller" name="account_type" value="seller">
+                <label for="type-seller">Seller</label>
+            </p>
+            <p>
+                <label for="business">If you are a Seller, describe your business:</label><br>
+                <textarea id="business" name="business_description" rows="4" cols="60" placeholder="Briefly describe your business"></textarea>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>How did you hear about us?</legend>
+            <input type="checkbox" id="src-search" name="source[]" value="search_engine">
+            <label for="src-search">Search Engine</label><br>
+            <input type="checkbox" id="src-facebook" name="source[]" value="facebook">
+            <label for="src-facebook">Facebook</label><br>
+            <input type="checkbox" id="src-friends" name="source[]" value="friends">
+            <label for="src-friends">Friends</label><br>
+            <input type="checkbox" id="src-others" name="source[]" value="others">
+            <label for="src-others">Others</label>
+        </fieldset>
+
+        <p>
+            <button type="submit">Register Account</button>
+            <button type="reset">Clear</button>
+        </p>
+    </form>
+</body>
+</html>

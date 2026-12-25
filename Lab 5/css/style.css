@@ -1,0 +1,133 @@
+:root {
+  --color-muted: #64748b;
+  --color-surface: #ffffff;
+  --color-primary: #14213d;
+  --color-secondary: #355c9b;
+  --color-accent: #fca311;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: var(--color-primary);
+  background: #f8fafc;
+}
+
+main {
+  padding: 1rem 5%;
+}
+
+footer {
+  padding: 1rem 5%;
+  color: var(--color-muted);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+figure img {
+  max-width: 320px;
+}
+
+.center {
+  text-align: center;
+}
+
+/* ---------- Promo banner ---------- */
+.promo-banner {
+  margin: 0;
+  padding: 0.7rem 1rem;
+  background: var(--color-accent);
+  color: var(--color-primary);
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+/* ---------- Header (flexbox + sticky + nesting) ---------- */
+header.top {
+  background: var(--color-primary);
+  color: var(--color-surface);
+  box-shadow: 0 3px 12px #0002;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 5%;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  h1 {
+    margin: 0;
+    font-size: 1.5rem;
+  }
+
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  a {
+    color: var(--color-surface);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--color-accent);
+    }
+  }
+}
+
+/* ---------- Support button (fixed) ---------- */
+.support-button {
+  background: var(--color-accent);
+  color: var(--color-primary);
+  padding: 0.9rem 1.4rem;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 5px 20px #0004;
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 200;
+}
+
+/* ---------- Table ---------- */
+table {
+  background: var(--color-surface);
+  box-shadow: 0 4px 15px rgb(0 0 0 / 0.08);
+  border-collapse: collapse;
+}
+
+caption {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  padding: 0.75rem;
+}
+
+thead th {
+  background: var(--color-primary);
+  color: var(--color-surface);
+  padding: 0.85rem 1rem;
+}
+
+tbody th,
+tbody td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+tfoot td {
+  padding: 0.85rem 1rem;
+  font-size: 0.875rem;
+  color: var(--color-muted);
+  background: #f8fafc;
+}
