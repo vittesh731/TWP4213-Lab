@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneaker Catalog</title>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../js/store.js" defer></script>
+    <script>
+        let product = ["Velocity Runner", "Street Flex", "Air Motion"];
+        console.log(product[0]);
+        console.log(product[product.length - 1]);
+        for (let i = 0; i < product.length; i++) {
+            console.log(product[i]);
+        }
+
+        const products = [
+            { id: 101, name: "Velocity Runner", brand: "Nike", price: 250 },
+            { id: 102, name: "Street Classic", brand: "Adidas", price: 180 },
+            { id: 103, name: "Court Pro", brand: "Puma", price: 350 }
+        ];
+
+        console.log(products[0].name);
+        console.log(products[0].price);
+
+        for (const item of products) {
+            console.log(`${item.name} - RM${item.price}`);
+        }
+    </script>
+</head>
+<body>
+    <p class="promo-banner">⚡ FREE SHIPPING ON ORDERS ABOVE RM150!</p>
+    <header class="top">
+        <div class="brand">
+            <h1>VELOCITY KICKS</h1>
+            <small>LIMITED EDITION SNEAKERS</small>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="catalog.html">Catalogue</a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main style="padding: 2rem 5%;">
+        <h2>Catalogue</h2>
+        <p>Open the browser console (F12) to see the products.</p>
+    </main>
+</body>
+</html>

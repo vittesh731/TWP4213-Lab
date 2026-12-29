@@ -1,0 +1,94 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="../style.css">
+    <script src="../js/store.js" defer></script>
+</head>
+<body>
+    <p class="promo-banner">⚡ FREE SHIPPING ON ORDERS ABOVE RM150!</p>
+
+    <header class="top">
+        <div class="brand">
+            <h1>VELOCITY KICKS</h1>
+            <small>LIMITED EDITION SNEAKERS</small>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="catalog.html">Catalogue</a></li>
+                <li><a href="sizing.html">Size Guide</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main style="padding: 2rem 5%;">
+        <section>
+            <h2>Send Us a Message</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    <p>
+                        <label for="fullName">Full Name</label><br>
+                        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" autocomplete="name" required>
+                    </p>
+                    <p>
+                        <label for="email">Email Address</label><br>
+                        <input type="email" id="email" name="email" placeholder="Enter your email address" autocomplete="email" required>
+                    </p>
+                    <p>
+                        <label for="phone">Phone Number</label><br>
+                        <input type="tel" id="phone" name="phone" placeholder="e.g. 0123456789" autocomplete="tel">
+                    </p>
+                    <p>
+                        <label for="enquiry">Enquiry Type</label><br>
+                        <select id="enquiry" name="enquiry" required>
+                            <option value="">-- Select Enquiry Type --</option>
+                            <option value="product">Product Information</option>
+                            <option value="sizing">Shoe Sizing</option>
+                            <option value="delivery">Delivery Information</option>
+                            <option value="order">Order Enquiry</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your Message</legend>
+                    <p>
+                        <label for="subject">Subject</label><br>
+                        <input type="text" id="subject" name="subject" placeholder="Enter message subject" required>
+                    </p>
+                    <p>
+                        <label for="message">Message</label><br>
+                        <textarea id="message" name="message" rows="6" cols="50" placeholder="Write your message here..." required></textarea>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Send Message</button>
+                    <button type="reset">Clear Form</button>
+                </p>
+            </form>
+        </section>
+
+        <section>
+            <h2>Other Ways to Contact Us</h2>
+            <address>
+                <p><strong>Email:</strong> <a href="mailto:support@velocitykicks.my">support@velocitykicks.my</a></p>
+                <p><strong>Location:</strong> Melaka, Malaysia</p>
+            </address>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <h3>VELOCITY KICKS</h3>
+        <p class="tagline">Step Into Your Next Adventure</p>
+        <p class="copyright">&copy; 2026 Velocity Kicks. All rights reserved.</p>
+    </footer>
+</body>
+</html>
